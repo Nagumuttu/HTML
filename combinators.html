@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding:0;
+            margin:0;
+            text-decoration:none;
+        }
+        p{
+            background-color: blue;
+            color:yellow;
+        }
+        /* Using Space is called as Decendent Combinator */
+            .outer p{
+                border:5px solid black;
+                background-color: aqua;
+            }
+            #inner>p{
+                background-color: bisque;
+                color:black;
+            }
+            /* Next sibling selector is used to select only the next item by using (+)  */
+            .seconditem+li{
+                border:3px dashed black;
+                background-color:blueviolet;
+            }
+            /*Subsequent selector: It will apply the given properties for all items which are present in the list*/
+            .ulfitem~li{
+                border:2px double black;
+                background-color:gold;
+            }
+            input:required{
+                background-color: red;
+            }
+            input:optional{
+                background-color: blue;
+            }
+            input:focus{
+                border:5px solid black;
+                padding:10px;
+                font-size:10px;
+            }
+            p::first-letter{
+                font-size:20px;
+            }
+            p::selection{
+                background-color:white;
+                color:red;
+            }
+            
+
+
+    </style>
+</head>
+<body>
+    <p>This is a outer para</p>
+    <div class="outer">
+        <div id="inner">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni, deserunt! Beatae, excepturi soluta. Sequi nulla magnam voluptate quas. Magnam delectus commodi quidem voluptate, perspiciatis enim nemo optio libero ullam repellendus incidunt ipsam recusandae dolore omnis eum ratione ea provident dignissimos quia sunt vitae hic iusto porro! Vero quis fugiat eaque?</p>
+        </div>
+    </div>
+    <div class="maindiv">
+        <div class="subdiv1">
+            <div class="subdiv2">
+                <h1>Welcome1</h1>
+            </div>
+            <h2>Welcome2</h2>
+        </div>
+        <h3>Welcome3</h1>
+    </div>
+    <ol>
+        <li>Orange</li>
+        <li class="seconditem">Apple</li>
+        <li>Grape</li>
+        <li>Pineapple</li>
+
+    </ol><br><br><br><br>
+    <ul>
+        <li class="ulfitem">Fruits</li>
+        <li>Vegetables</li>
+        <li>Coffee</li>
+        <li>Tea</li>
+        <li>Milk</li>
+    </ul>
+    <form>
+        <label for="fname" >Firstname</label>
+        <input type="text" name="fname" id="fname" required placeholder="enter your first name">
+        <label for="lname">Lastname</label>
+        <input type="text" name="lname" id="lname" placeholder="Enter your last name">
+        <input type="submit" name="submit here" value="Submit">
+    </form>
+</body>
+</html>

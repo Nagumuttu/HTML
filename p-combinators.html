@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding:1px;
+            margin:1px;
+            text-decoration:none;
+        }
+p{
+    color: beige;
+    background-color: black;
+}
+.abc{
+    border: 2px solid black;
+    background-color: bisque;
+    
+}
+.xyz>p{
+   color: blue;
+   background-color: azure;
+}
+h1,h2,h3{
+    color: brown;
+}
+.seconditem+li{
+    border: chocolate;
+    background-color: aliceblue;
+
+}
+#ulfitem~li{
+    background-color: blanchedalmond;
+    color: calc(blueviolet);
+}
+input:required{
+    color: crimson;
+    background-color: aliceblue;
+}
+input:optional{
+    background-color: cornsilk;
+    color:black;
+}
+input:focus{
+    text-decoration: azure;
+    color: black;
+}
+p:first-letter{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: oblique;
+}  
+p::selection{
+    background-color: cadetblue;
+    color: azure;
+    font-size: medium;
+}
+
+
+    </style>
+</head>
+<body>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Id, provident?</p>
+   <div class="abc">
+    <div class="xyz">
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vero error accusantium enim veritatis, corrupti numquam.</p>
+        </div>
+    </div><br><br>
+    
+   <div class="123">
+    <div class="456">
+        <div class="789">
+    <h1>Paravm</h1>
+    </div>
+    <h2>Parvam</h2>
+   </div>
+   <h3>Parvam</h3>
+   </div><br><br>
+
+   <ul>
+    <li class="seconditem">milk</li>
+    <li>coffee</li>
+    <li>tea</li>
+    <li>boost</li>
+   </ul><br><br>
+
+   <ol>
+    <li id="ulfitem">fruits</li>
+    <li>colors</li>
+    <li>vegetables</li>
+    <li>gadgets</li>
+   </ol><br><br>
+   <form>
+    <label for="f name">first name</label>
+    <input type="text" name="f name" id="f name" required placeholder="enter your f name"><br><br>
+    <label for="l name"> last name</label>
+    <input type="text" name="l name" id="l name" placeholder="enter your l name"><br><br>
+    <input type="submit" name="submit" value="submit">
+   </form>
+</body>
+</html>
